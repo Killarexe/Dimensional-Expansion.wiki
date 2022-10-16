@@ -18,7 +18,6 @@ Here is a table with the lastest versions with minecraft versions.
 | 1.16.4      | [![Generic badge](https://img.shields.io/badge/release-0.1a-dark_green.svg)](https://shields.io/) |
 ```gradle
 dependencies {
-                                                                              //1.19.2     //0.6.1a
     implementation 'net.killarexe.dimensional-expansion:dimensional-expansion-<mc-version>:<version>'
 }
 ```
