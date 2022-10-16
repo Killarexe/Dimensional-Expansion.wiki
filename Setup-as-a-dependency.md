@@ -7,7 +7,15 @@ repositories {
 }
 ```
 ### Step 2: Add the jitpack repository to your build file.
-Currently the last version is 0.6.1a for 1.19.2.
+Here is a table with the lastest versions with minecraft versions.
+| MC Versions | DE Versions |
+| ----------- | ----------- |
+| 1.19.2      | [![Generic badge](https://img.shields.io/badge/release-0.6.1a-dark_green.svg)](https://shields.io/) |
+| 1.19        | [![Generic badge](https://img.shields.io/badge/release-0.6a-dark_green.svg)](https://shields.io/) |
+| 1.18.2      | [![Generic badge](https://img.shields.io/badge/release-0.5.1a-dark_green.svg)](https://shields.io/) |
+| 1.18.1      | [![Generic badge](https://img.shields.io/badge/release-0.4.1a-dark_green.svg)](https://shields.io/) |
+| 1.17.1      | [![Generic badge](https://img.shields.io/badge/release-0.2a-dark_green.svg)](https://shields.io/) |
+| 1.16.4      | [![Generic badge](https://img.shields.io/badge/release-0.1a-dark_green.svg)](https://shields.io/) |
 ```gradle
 dependencies {
                                                                               //1.19.2     //0.6.1a
