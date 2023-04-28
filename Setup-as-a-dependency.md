@@ -10,6 +10,7 @@ repositories {
 Here is a table with the lastest versions with minecraft versions.
 | MC Versions | DE Versions |
 | ----------- | ----------- |
+| 1.19.3      | [![Generic badge](https://img.shields.io/badge/release-0.8a-dark_green.svg)](https://shields.io/) |
 | 1.19.2      | [![Generic badge](https://img.shields.io/badge/release-0.7a-dark_green.svg)](https://shields.io/) |
 | 1.19        | [![Generic badge](https://img.shields.io/badge/release-0.6a-dark_green.svg)](https://shields.io/) |
 | 1.18.2      | [![Generic badge](https://img.shields.io/badge/release-0.5.1a-dark_green.svg)](https://shields.io/) |
