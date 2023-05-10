@@ -16,6 +16,7 @@ Dimensional Expansion is a Minecraft mod avaliable on Forge(maybe Fabric later) 
 5. [Food Items]()
     1. [Violet Carrot]()
     2. [Savorleaf]()
+    3. [Purple Berry]()
 
 ## [Blocks]()
 1. [Display Block]()
