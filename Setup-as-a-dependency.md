@@ -1,6 +1,6 @@
 # How to set up as a dependency ?
 It's simple to add Dimensional Expansion as a dependency to your mod.
-### Step 1: Add the docteam repository to your build file.
+### Step 1: Add the jitpack repository to your build file.
 ```gradle
 repositories {
    maven { url 'https://jitpack.io' }
@@ -10,6 +10,7 @@ repositories {
 Here is a table with the lastest versions with minecraft versions.
 | MC Versions | DE Versions |
 | ----------- | ----------- |
+| 1.19.4      | [![Generic badge](https://img.shields.io/badge/release-0.8.1a-dark_green.svg)](https://shields.io/) |
 | 1.19.3      | [![Generic badge](https://img.shields.io/badge/release-0.8a-dark_green.svg)](https://shields.io/) |
 | 1.19.2      | [![Generic badge](https://img.shields.io/badge/release-0.7a-dark_green.svg)](https://shields.io/) |
 | 1.19        | [![Generic badge](https://img.shields.io/badge/release-0.6a-dark_green.svg)](https://shields.io/) |
