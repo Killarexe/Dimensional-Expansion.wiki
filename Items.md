@@ -1,4 +1,3 @@
-# Items
 1. ### [Power Stones]()
     1. #### [Time Power Stone]()
     2. #### [Remote Power Stone]()
