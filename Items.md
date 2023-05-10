@@ -1,0 +1,13 @@
+# Items
+1. ### [Power Stones]()
+    1. #### [Time Power Stone]()
+    2. #### [Remote Power Stone]()
+    3. #### [Warp Power Stone]()
+    4. #### [Weather Power Stone]()
+2. ### [Mixed Coals]()
+3. ### [Coord Linker]()
+4. ### [Simix Hammer]()
+5. ### [Food Items]()
+    1. #### [Violet Carrot]()
+    2. #### [Savorleaf]()
+    3. #### [Purple Berry]()
