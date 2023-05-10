@@ -22,6 +22,11 @@ Dimensional Expansion is a Minecraft mod avaliable on Forge(maybe Fabric later) 
 2. [Enchant Transfer Table]()
 3. ~~[Essence Extractor(Unused)]()~~
 4. [PurpleHeart Wood]()
+5. [Ores]()
+    1. [Palon Ore]()
+    2. [Bassmite Ore]()
+    3. [Simix Ore]()
+    4. [Emertyst Ore]()
 
 ## [The Origin]()
 1. [How get in]()
