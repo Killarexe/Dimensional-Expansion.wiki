@@ -14,7 +14,7 @@ Gives you a remote effect for 30 seconds.
 
 ### How to find
 
-It can be found in a **Temple House from an [Origin Village](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures).**
+It can be found in a **Temple House from an [Origin Village](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures#origin-village).**
 
 ## Time Power Stone
 
@@ -24,7 +24,7 @@ Set the night during day time and set the day during night time.
 
 ### How to find
 
-It can be found on **[Abandonned Poratals](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures)**
+It can be found on **[Abandonned Poratals](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures#abandonned-portal)**
 
 ## Weather Power Stone
 
@@ -34,7 +34,7 @@ Like the Time Power Stone but for the weather. Set rain if it is not rainning an
 
 ### How to find
 
-It can be found in a **Fisher House from an [Origin Village](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures).**
+It can be found in a **Fisher House from an [Origin Village](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures#origin-village).**
 
 ## Warp Power Stones
 
@@ -44,5 +44,5 @@ Bring you back to you latest spawn point.
 
 ### How to find
 
-It can be found in a **Cartographier House from an [Origin Village](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures).**
+It can be found in a **Cartographier House from an [Origin Village](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures#origin-village).**
 
