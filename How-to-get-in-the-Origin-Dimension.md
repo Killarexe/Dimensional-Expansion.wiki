@@ -6,7 +6,7 @@ The answer is *quite* simple. Like the Nether you will need to make a portal lik
 
 Like the Nether portal we use Origin Frames to make our portal.
 
-It can be obtained by crafting or find it by loots or structures like the [Abandonned Portals]().
+It can be obtained by **crafting or by loots or structures like the [Abandonned Portals](https://github.com/Killarexe/Dimensional-Expansion/wiki/Structures#abandonned-portal)**.
 
 **Origin Frame craft:**
 
