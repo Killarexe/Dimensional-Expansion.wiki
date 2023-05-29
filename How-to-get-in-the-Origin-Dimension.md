@@ -1,5 +1,3 @@
-# How to get in the Origin Dimension
-
 **A question that many of you said** *"How to get in the Origin Dimension"*
 
 The answer is *quite* simple. Like the Nether you will need to make a portal like a Nether portal.
