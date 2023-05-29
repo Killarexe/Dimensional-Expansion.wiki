@@ -1,5 +1,5 @@
 # Welcome to the Dimensional-Expansion wiki!
-### IMPORTANT: This Wiki inform for version superior than 0.7.1a
+### IMPORTANT: This Wiki inform for version superior than 0.6.1a
 Dimensional Expansion is a Minecraft mod avaliable on Forge(maybe Fabric later) who adds new tools and weapons for your gears, blocks and for builders, items with special poperities and the main feature that is currenly in progress is a new dimension with dungeons, villages and other structures.
 
 # Table of contents
